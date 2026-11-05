@@ -1,60 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sudhir Portfolio Website">
-<meta name="keywords" content="Portfolio, Web Development, Student">
-<meta name="author" content="Sudhir V">
-<title>Home | Sudhir Portfolio</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sudhir V - Aspiring Software Engineer | ML & Web Developer Portfolio">
+    <meta name="keywords" content="Sudhir V, Portfolio, Software Engineer, Machine Learning, Web Developer, Java, Python, Node.js">
+    <meta name="author" content="Sudhir V">
+    <title>Sudhir V | Portfolio - Aspiring Software Engineer</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <h1>Sudhir V</h1>
-    <p>Web Development Intern | Student</p>
-</header>
+    <!-- Sticky Navigation -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-code"></i> Sudhir <span>V</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+                <a href="projects.html"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+                <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+            </div>
+        </div>
+    </nav>
 
-<nav aria-label="Main Navigation">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-</nav>
+    <!-- Hero Header -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-graduation-cap"></i> B.E. Computer Science & Engineering (2024–2028)
+            </div>
+            <h1>Sudhir V</h1>
+            <p class="subtitle">Aspiring Software Engineer | ML & Web Developer</p>
+            
+            <div class="hero-contact-bar">
+                <a href="tel:9025595639"><i class="fa-solid fa-phone"></i> 9025595639</a>
+                <a href="mailto:sudhirkvp2023@gmail.com"><i class="fa-solid fa-envelope"></i> sudhirkvp2023@gmail.com</a>
+                <span><i class="fa-solid fa-location-dot"></i> Erode, Tamil Nadu</span>
+                <a href="https://github.com/sudhir01082007" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i> github.com/sudhir01082007
+                </a>
+                <a href="https://linkedin.com/in/sudhir0108" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i> linkedin.com/in/sudhir0108
+                </a>
+            </div>
 
-<main role="main">
+            <div class="hero-cta">
+                <a href="projects.html" class="btn btn-primary"><i class="fa-solid fa-diagram-project"></i> View Projects</a>
+                <a href="about.html" class="btn btn-outline"><i class="fa-solid fa-user-tie"></i> Full Profile & Experience</a>
+                <a href="contact.html" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Get In Touch</a>
+            </div>
+        </div>
+    </header>
 
-<section>
-    <h2>Welcome</h2>
+    <main role="main">
 
-    <p>
-        Welcome to my portfolio website. I am passionate about web
-        development and software technologies. I enjoy learning new
-        technologies and applying them through projects and internships.
-    </p>
-</section>
+        <!-- Quick Stats Grid -->
+        <section class="stats-grid" aria-label="Key Highlights">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                <div class="stat-value">8.5 / 10</div>
+                <div class="stat-label">Academic CGPA</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                <div class="stat-value">350+</div>
+                <div class="stat-label">LeetCode Problems Solved</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-briefcase"></i></div>
+                <div class="stat-value">2</div>
+                <div class="stat-label">Internships Completed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fa-solid fa-medal"></i></div>
+                <div class="stat-value">50 & 100</div>
+                <div class="stat-label">Day Streak Badges</div>
+            </div>
+        </section>
 
-<section>
-    <h2>Skills</h2>
+        <!-- Professional Summary -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-bullseye"></i> Professional Summary</h2>
+            </div>
+            <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary);">
+                Computer Science undergraduate <strong>(CGPA 8.5/10)</strong> with hands-on experience in <strong>Java</strong>, 
+                <strong>Python</strong>, and <strong>full-stack web development</strong>. Built and deployed full-stack and machine learning 
+                projects, completed web development and ML internships, and applies <strong>Data Structures &amp; Algorithms</strong> to solve 
+                real-world problems. Seeking a <strong>Software Engineer / Web Developer</strong> role to contribute technical and problem-solving skills.
+            </p>
+        </section>
 
-    <ul>
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>Java</li>
-        <li>MySQL</li>
-        <li>JDBC</li>
-        <li>Git & GitHub</li>
-        <li>Web Development</li>
-    </ul>
-</section>
+        <!-- Technical Skills Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-screwdriver-wrench"></i> Technical Skills</h2>
+                <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">Updated from Resume</span>
+            </div>
 
-</main>
+            <div class="skills-container">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-terminal"></i> Programming Languages</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-brands fa-java text-primary"></i> Java</span>
+                        <span class="skill-pill"><i class="fa-brands fa-python text-primary"></i> Python</span>
+                        <span class="skill-pill"><i class="fa-solid fa-c"></i> C</span>
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> SQL</span>
+                    </div>
+                </div>
 
-<footer>
-    <p>&copy; 2026 Sudhir V | Portfolio Website</p>
-</footer>
+                <!-- Web Technologies -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-globe"></i> Web Technologies</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-brands fa-html5"></i> HTML5</span>
+                        <span class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                        <span class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+                        <span class="skill-pill"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                    </div>
+                </div>
+
+                <!-- Databases -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-server"></i> Database</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> MySQL</span>
+                        <span class="skill-pill"><i class="fa-solid fa-table"></i> Relational Database Design</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-toolbox"></i> Tools &amp; Platforms</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+                        <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
+                        <span class="skill-pill"><i class="fa-solid fa-code"></i> VS Code</span>
+                    </div>
+                </div>
+
+                <!-- Core Subjects -->
+                <div class="skill-category" style="grid-column: 1 / -1;">
+                    <h3><i class="fa-solid fa-book-bookmark"></i> Core Computer Science Subjects</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-solid fa-network-wired"></i> Data Structures &amp; Algorithms</span>
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> DBMS</span>
+                        <span class="skill-pill"><i class="fa-solid fa-microchip"></i> Operating Systems</span>
+                        <span class="skill-pill"><i class="fa-solid fa-diagram-project"></i> Computer Networks</span>
+                        <span class="skill-pill"><i class="fa-solid fa-cubes"></i> Object-Oriented Programming (OOP)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Preview -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-rocket"></i> Featured Projects</h2>
+                <a href="projects.html" class="btn btn-outline" style="color: var(--primary); border-color: var(--primary); padding: 6px 14px; font-size: 0.88rem;">
+                    See All Projects <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <span class="project-badge">Full-Stack</span>
+                    <div>
+                        <h3>Smart Campus Maintenance System</h3>
+                        <p class="project-subtitle">HTML, CSS, JavaScript, Node.js, MySQL</p>
+                        <ul class="project-highlights">
+                            <li>Developed a web-based complaint management system with role-based login and complaint tracking.</li>
+                            <li>Integrated a MySQL database for secure, structured storage and retrieval of complaint records.</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech-tags">
+                        <span class="tech-tag">HTML5/CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Role-Based Auth</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <span class="project-badge">Machine Learning</span>
+                    <div>
+                        <h3>Intrusion Detection System using Machine Learning</h3>
+                        <p class="project-subtitle">Python, Scikit-learn, Pandas, NumPy</p>
+                        <ul class="project-highlights">
+                            <li>Built and evaluated ML models for network intrusion detection using data preprocessing and feature selection.</li>
+                            <li>Compared model performance using Accuracy, Precision, Recall, and F1-Score.</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech-tags">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Scikit-learn</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">NumPy</span>
+                        <span class="tech-tag">ML Evaluation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Sudhir V</h3>
+                <p>Aspiring Software Engineer | ML & Web Developer</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/sudhir01082007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/sudhir0108" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:sudhirkvp2023@gmail.com" class="social-icon-btn" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sudhir V | Portfolio Website. All Rights Reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

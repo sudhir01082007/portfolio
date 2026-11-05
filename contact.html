@@ -1,60 +1,179 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Sudhir Portfolio</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Sudhir V - Aspiring Software Engineer | ML & Web Developer">
+    <meta name="author" content="Sudhir V">
+    <title>Contact Me | Sudhir V Portfolio</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <h1>Contact Me</h1>
-</header>
+    <!-- Sticky Navigation -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-code"></i> Sudhir <span>V</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+                <a href="projects.html"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+                <a href="contact.html" class="active"><i class="fa-solid fa-envelope"></i> Contact</a>
+            </div>
+        </div>
+    </nav>
 
-<nav aria-label="Main Navigation">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-</nav>
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Contact Me</h1>
+        <p>Feel free to reach out for software engineering opportunities, internships, or collaborations</p>
+    </header>
 
-<main role="main">
+    <main role="main">
 
-<section>
-    <h2>Get In Touch</h2>
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-comments"></i> Get In Touch</h2>
+                <span style="font-size: 0.85rem; color: var(--accent); font-weight: 700;">
+                    <i class="fa-solid fa-circle" style="font-size: 0.6rem;"></i> Available for Opportunities
+                </span>
+            </div>
 
-    <form>
+            <div class="contact-layout">
+                <!-- Contact Info Panel -->
+                <div class="contact-info-panel">
+                    <!-- Phone -->
+                    <a href="tel:9025595639" class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-info-details">
+                            <h4>Phone</h4>
+                            <p>+91 9025595639</p>
+                        </div>
+                    </a>
 
-        <label for="name">Full Name</label>
-        <input type="text"
-               id="name"
-               aria-label="Enter your full name"
-               required>
+                    <!-- Email -->
+                    <a href="mailto:sudhirkvp2023@gmail.com" class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-info-details">
+                            <h4>Email</h4>
+                            <p>sudhirkvp2023@gmail.com</p>
+                        </div>
+                    </a>
 
-        <label for="email">Email Address</label>
-        <input type="email"
-               id="email"
-               aria-label="Enter your email address"
-               required>
+                    <!-- Location -->
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-info-details">
+                            <h4>Location</h4>
+                            <p>Erode, Tamil Nadu, India</p>
+                        </div>
+                    </div>
 
-        <label for="message">Message</label>
-        <textarea id="message"
-                  rows="5"
-                  aria-label="Enter your message"
-                  required></textarea>
+                    <!-- GitHub -->
+                    <a href="https://github.com/sudhir01082007" target="_blank" rel="noopener noreferrer" class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-brands fa-github"></i></div>
+                        <div class="contact-info-details">
+                            <h4>GitHub</h4>
+                            <p>github.com/sudhir01082007</p>
+                        </div>
+                    </a>
 
-        <button type="submit">Send Message</button>
+                    <!-- LinkedIn -->
+                    <a href="https://linkedin.com/in/sudhir0108" target="_blank" rel="noopener noreferrer" class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fa-brands fa-linkedin"></i></div>
+                        <div class="contact-info-details">
+                            <h4>LinkedIn</h4>
+                            <p>linkedin.com/in/sudhir0108</p>
+                        </div>
+                    </a>
+                </div>
 
-    </form>
-</section>
+                <!-- Contact Form Panel -->
+                <div class="contact-form-container">
+                    <h3 style="margin-bottom: 16px; color: var(--dark); font-size: 1.25rem;">
+                        <i class="fa-solid fa-paper-plane text-primary"></i> Send a Message
+                    </h3>
 
-</main>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name"><i class="fa-solid fa-user"></i> Full Name *</label>
+                            <input type="text" id="name" class="form-control" placeholder="e.g. John Doe" required>
+                        </div>
 
-<footer>
-    <p>&copy; 2026 Sudhir V | Portfolio Website</p>
-</footer>
+                        <div class="form-group">
+                            <label for="email"><i class="fa-solid fa-envelope"></i> Email Address *</label>
+                            <input type="email" id="email" class="form-control" placeholder="e.g. john@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject"><i class="fa-solid fa-tag"></i> Subject *</label>
+                            <input type="text" id="subject" class="form-control" placeholder="e.g. Software Engineer Role / Internship Opportunity" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message"><i class="fa-solid fa-message"></i> Message *</label>
+                            <textarea id="message" rows="5" class="form-control" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+
+                        <div id="formSuccess" class="form-alert success">
+                            <i class="fa-solid fa-circle-check"></i> Thank you! Your message has been prepared. You can also reach out directly via email at <strong>sudhirkvp2023@gmail.com</strong>.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Sudhir V</h3>
+                <p>Aspiring Software Engineer | ML & Web Developer</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/sudhir01082007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/sudhir0108" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:sudhirkvp2023@gmail.com" class="social-icon-btn" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sudhir V | Portfolio Website. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const alertBox = document.getElementById('formSuccess');
+            alertBox.style.display = 'block';
+            document.getElementById('contactForm').reset();
+            setTimeout(() => {
+                alertBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }, 100);
+        }
+    </script>
 
 </body>
 </html>

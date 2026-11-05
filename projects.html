@@ -1,57 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Projects | Sudhir Portfolio</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects by Sudhir V - Full-Stack Web Development and Machine Learning Projects">
+    <meta name="author" content="Sudhir V">
+    <title>Projects | Sudhir V Portfolio</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header>
-    <h1>Projects</h1>
-</header>
+    <!-- Sticky Navigation -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-code"></i> Sudhir <span>V</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+                <a href="projects.html" class="active"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+                <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+            </div>
+        </div>
+    </nav>
 
-<nav aria-label="Main Navigation">
-    <a href="index.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-</nav>
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>Projects</h1>
+        <p>Showcasing projects from my resume: Full-Stack Web Development and Machine Learning</p>
+    </header>
 
-<main role="main">
+    <main role="main">
 
-<section>
-    <h2>My Projects</h2>
+        <!-- Featured Projects Section from Resume -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-star"></i> Featured Projects</h2>
+                <span style="font-size: 0.85rem; color: var(--primary); font-weight: 700;">From Resume</span>
+            </div>
 
-    <div class="project-card">
-        <h3>Personal Portfolio Website</h3>
-        <p>Developed using HTML and CSS to showcase personal information and projects.</p>
-    </div>
+            <div class="projects-grid">
+                <!-- Project 1: Smart Campus Maintenance System -->
+                <div class="project-card">
+                    <span class="project-badge">Web Development</span>
+                    <div>
+                        <h3>Smart Campus Maintenance System</h3>
+                        <p class="project-subtitle"><i class="fa-solid fa-code"></i> HTML, CSS, JavaScript, Node.js, MySQL</p>
+                        
+                        <ul class="project-highlights">
+                            <li>Developed a web-based complaint management system with role-based login and complaint tracking.</li>
+                            <li>Integrated a MySQL database for secure, structured storage and retrieval of complaint records.</li>
+                        </ul>
+                    </div>
 
-    <div class="project-card">
-        <h3>Student Management System</h3>
-        <p>Built using Java and MySQL to manage student records efficiently.</p>
-    </div>
+                    <div>
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
 
-    <div class="project-card">
-        <h3>Product Management System</h3>
-        <p>Created using Java JDBC and MySQL for product database management.</p>
-    </div>
+                <!-- Project 2: Intrusion Detection System using Machine Learning -->
+                <div class="project-card">
+                    <span class="project-badge">Machine Learning</span>
+                    <div>
+                        <h3>Intrusion Detection System using Machine Learning</h3>
+                        <p class="project-subtitle"><i class="fa-solid fa-brain"></i> Python, Scikit-learn, Pandas, NumPy</p>
+                        
+                        <ul class="project-highlights">
+                            <li>Built and evaluated ML models for network intrusion detection using data preprocessing and feature selection.</li>
+                            <li>Compared model performance using Accuracy, Precision, Recall, and F1-Score.</li>
+                        </ul>
+                    </div>
 
-    <div class="project-card">
-        <h3>Employee Record Management System</h3>
-        <p>Developed a Java CRUD application for employee data management.</p>
-    </div>
+                    <div>
+                        <div class="project-tech-tags">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Scikit-learn</span>
+                            <span class="tech-tag">Pandas</span>
+                            <span class="tech-tag">NumPy</span>
+                            <span class="tech-tag">ML Evaluation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-</section>
+        <!-- Additional Projects Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-folder-open"></i> Additional Development Projects</h2>
+                <span style="font-size: 0.85rem; color: var(--text-muted); font-weight: 600;">Java, Database &amp; Web</span>
+            </div>
 
-</main>
+            <div class="projects-grid">
+                <!-- Project 3: Student Management System -->
+                <div class="project-card">
+                    <span class="project-badge" style="background: #f0fdf4; color: #16a34a; border-color: #bbf7d0;">Java &amp; DB</span>
+                    <div>
+                        <h3>Student Management System</h3>
+                        <p class="project-subtitle"><i class="fa-brands fa-java"></i> Java, MySQL</p>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem; margin-bottom: 14px;">
+                            Built using Java and MySQL to manage student records efficiently.
+                        </p>
+                    </div>
+                    <div class="project-tech-tags">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">CRUD</span>
+                    </div>
+                </div>
 
-<footer>
-    <p>&copy; 2026 Sudhir V | Portfolio Website</p>
-</footer>
+                <!-- Project 4: Product Management System -->
+                <div class="project-card">
+                    <span class="project-badge" style="background: #f0fdf4; color: #16a34a; border-color: #bbf7d0;">Database</span>
+                    <div>
+                        <h3>Product Management System</h3>
+                        <p class="project-subtitle"><i class="fa-solid fa-database"></i> Java JDBC, MySQL</p>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem; margin-bottom: 14px;">
+                            Created using Java JDBC and MySQL for product database management.
+                        </p>
+                    </div>
+                    <div class="project-tech-tags">
+                        <span class="tech-tag">Java JDBC</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project 5: Employee Record Management System -->
+                <div class="project-card">
+                    <span class="project-badge" style="background: #f0fdf4; color: #16a34a; border-color: #bbf7d0;">Java</span>
+                    <div>
+                        <h3>Employee Record Management System</h3>
+                        <p class="project-subtitle"><i class="fa-solid fa-users"></i> Java, MySQL</p>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem; margin-bottom: 14px;">
+                            Developed a Java CRUD application for employee data management.
+                        </p>
+                    </div>
+                    <div class="project-tech-tags">
+                        <span class="tech-tag">Java OOP</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Project 6: Personal Portfolio Website -->
+                <div class="project-card">
+                    <span class="project-badge" style="background: #eff6ff; color: #2563eb; border-color: #bfdbfe;">Frontend</span>
+                    <div>
+                        <h3>Personal Portfolio Website</h3>
+                        <p class="project-subtitle"><i class="fa-brands fa-html5"></i> HTML, CSS, JavaScript</p>
+                        <p style="color: var(--text-secondary); font-size: 0.93rem; margin-bottom: 14px;">
+                            Developed using HTML and CSS to showcase personal information, skills, and projects.
+                        </p>
+                    </div>
+                    <div class="project-tech-tags">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Sudhir V</h3>
+                <p>Aspiring Software Engineer | ML & Web Developer</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/sudhir01082007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/sudhir0108" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:sudhirkvp2023@gmail.com" class="social-icon-btn" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sudhir V | Portfolio Website. All Rights Reserved.</p>
+        </div>
+    </footer>
 
 </body>
 </html>

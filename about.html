@@ -1,51 +1,305 @@
-<section>
-    <h2>About Me</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Sudhir V - Education, Experience, Certifications, and Achievements">
+    <meta name="author" content="Sudhir V">
+    <title>About Me | Sudhir V Portfolio</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <div class="about-card">
-        <h3>Personal Profile</h3>
+    <!-- Sticky Navigation -->
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <i class="fa-solid fa-code"></i> Sudhir <span>V</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="about.html" class="active"><i class="fa-solid fa-user"></i> About</a>
+                <a href="projects.html"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+                <a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+            </div>
+        </div>
+    </nav>
 
-        <p>
-            Hello! I am Sudhir V, an undergraduate student with a strong
-            interest in Web Development and Software Engineering. I am
-            passionate about learning new technologies and applying my
-            knowledge through practical projects and internship experiences.
-        </p>
+    <!-- Page Header -->
+    <header class="page-header">
+        <h1>About Me</h1>
+        <p>Aspiring Software Engineer | ML & Web Developer</p>
+    </header>
 
-        <p>
-            I enjoy working on innovative solutions, improving my
-            problem-solving abilities, and continuously developing both
-            technical and professional skills. My goal is to build a
-            successful career in the technology industry while contributing
-            effectively to meaningful projects.
-        </p>
-    </div>
+    <main role="main">
 
-    <div class="about-card">
-        <h3>Education</h3>
+        <!-- Professional Summary Card -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-user-tie"></i> Professional Summary</h2>
+            </div>
+            <p style="font-size: 1.05rem; line-height: 1.8; color: var(--text-secondary);">
+                Computer Science undergraduate <strong>(CGPA 8.5/10)</strong> with hands-on experience in <strong>Java</strong>, 
+                <strong>Python</strong>, and <strong>full-stack web development</strong>. Built and deployed full-stack and machine learning 
+                projects, completed web development and ML internships, and applies <strong>Data Structures &amp; Algorithms</strong> to solve 
+                real-world problems. Seeking a <strong>Software Engineer / Web Developer</strong> role to contribute technical and problem-solving skills.
+            </p>
+        </section>
 
-        <p><strong>Degree:</strong> Bachelor of Engineering</p>
+        <!-- Technical Skills Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-screwdriver-wrench"></i> Technical Skills</h2>
+            </div>
 
-        <p><strong>Institution:</strong> Nandha Engineering College</p>
+            <div class="skills-container">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-terminal"></i> Programming Languages</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-brands fa-java text-primary"></i> Java</span>
+                        <span class="skill-pill"><i class="fa-brands fa-python text-primary"></i> Python</span>
+                        <span class="skill-pill"><i class="fa-solid fa-c"></i> C</span>
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> SQL</span>
+                    </div>
+                </div>
 
-        <p><strong>Current CGPA:</strong> 8.3</p>
+                <!-- Web Technologies -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-globe"></i> Web Technologies</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-brands fa-html5"></i> HTML</span>
+                        <span class="skill-pill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                        <span class="skill-pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+                        <span class="skill-pill"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                    </div>
+                </div>
 
-        <p>
-            Currently pursuing undergraduate studies with a focus on
-            programming, web technologies, software development,
-            and database management systems.
-        </p>
-    </div>
+                <!-- Database -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-server"></i> Database</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> MySQL</span>
+                    </div>
+                </div>
 
-    <div class="about-card">
-        <h3>Career Objective</h3>
+                <!-- Tools & Platforms -->
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-toolbox"></i> Tools &amp; Platforms</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-brands fa-git-alt"></i> Git</span>
+                        <span class="skill-pill"><i class="fa-brands fa-github"></i> GitHub</span>
+                        <span class="skill-pill"><i class="fa-solid fa-code"></i> VS Code</span>
+                    </div>
+                </div>
 
-        <p>
-            To secure a challenging opportunity in the field of software
-            development where I can apply my knowledge, enhance my skills,
-            and gain valuable industry experience. I aspire to contribute
-            to organizational growth while continuously learning and
-            adapting to emerging technologies.
-        </p>
-    </div>
+                <!-- Core Subjects -->
+                <div class="skill-category" style="grid-column: 1 / -1;">
+                    <h3><i class="fa-solid fa-book-bookmark"></i> Core Subjects</h3>
+                    <div class="skill-pills">
+                        <span class="skill-pill"><i class="fa-solid fa-network-wired"></i> Data Structures &amp; Algorithms</span>
+                        <span class="skill-pill"><i class="fa-solid fa-database"></i> DBMS</span>
+                        <span class="skill-pill"><i class="fa-solid fa-microchip"></i> Operating Systems</span>
+                        <span class="skill-pill"><i class="fa-solid fa-diagram-project"></i> Computer Networks</span>
+                        <span class="skill-pill"><i class="fa-solid fa-cubes"></i> OOP (Object-Oriented Programming)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-</section>
+        <!-- Experience Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-briefcase"></i> Experience</h2>
+            </div>
+
+            <div class="timeline">
+                <!-- Internship 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Web Development Intern</h3>
+                            <span class="date-badge">1 Month, 2026</span>
+                        </div>
+                        <div class="timeline-company">Thiranex Pvt. Ltd. (Virtual Internship)</div>
+                        <ul class="project-highlights" style="margin-top: 10px;">
+                            <li>Developed responsive web applications using HTML, CSS, and JavaScript across frontend and backend tasks.</li>
+                            <li>Used Git for version control and debugging while completing real-world industry project tasks.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Internship 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Machine Learning Intern</h3>
+                            <span class="date-badge">Apr – May 2026</span>
+                        </div>
+                        <div class="timeline-company">CodSoft</div>
+                        <ul class="project-highlights" style="margin-top: 10px;">
+                            <li>Built and evaluated prediction and classification ML models on real-world datasets using Python.</li>
+                            <li>Improved model accuracy through data preprocessing and feature engineering.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>B.E. Computer Science and Engineering (Pursuing)</h3>
+                            <span class="date-badge">2024 – 2028</span>
+                        </div>
+                        <div class="timeline-company">Nandha Engineering College, Anna University</div>
+                        <p style="color: var(--text-secondary); margin-top: 8px;">
+                            <strong>Academic Record:</strong> <span style="color: var(--primary); font-weight: 700; font-size: 1.05rem;">CGPA: 8.5 / 10</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="content-section">
+            <div class="section-header">
+                <h2 class="section-title"><i class="fa-solid fa-certificate"></i> Certifications</h2>
+            </div>
+
+            <div class="grid-cards">
+                <div class="info-card">
+                    <div class="info-card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <div class="info-card-body">
+                        <h4>Deloitte Australia – Data Analytics Job Simulation</h4>
+                        <p>Issued by Forage</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="info-card-body">
+                        <h4>Thiranex Web Development Internship Certificate</h4>
+                        <p>Issued by Thiranex Pvt. Ltd.</p>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <div class="info-card-icon"><i class="fa-solid fa-brain"></i></div>
+                    <div class="info-card-body">
+                        <h4>CodSoft Machine Learning Internship Certificate</h4>
+                        <p>Issued by CodSoft</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements & Languages Section -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 25px;">
+            <!-- Achievements -->
+            <section class="content-section" style="margin-bottom: 0;">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fa-solid fa-trophy"></i> Achievements</h2>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 14px;">
+                    <div class="info-card">
+                        <div class="info-card-icon" style="background: #fef3c7; color: #d97706;">
+                            <i class="fa-solid fa-fire"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>350+ Problems Solved on LeetCode</h4>
+                            <p>Earned the 50-day and 100-day streak badges.</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon" style="background: #e0e7ff; color: #4338ca;">
+                            <i class="fa-solid fa-code-fork"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Technical Hackathons &amp; Coding Contests</h4>
+                            <p>Participated in technical hackathons and competitive coding contests.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Languages -->
+            <section class="content-section" style="margin-bottom: 0;">
+                <div class="section-header">
+                    <h2 class="section-title"><i class="fa-solid fa-language"></i> Languages</h2>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 16px;">
+                    <div class="info-card">
+                        <div class="info-card-icon" style="background: #dcfce7; color: #16a34a;">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Languages</h4>
+                            <p style="font-size: 1rem; color: var(--dark); font-weight: 600; margin-top: 4px;">
+                                English, Tamil
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-card-icon" style="background: #fee2e2; color: #dc2626;">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="info-card-body">
+                            <h4>Location</h4>
+                            <p style="font-size: 1rem; color: var(--dark); font-weight: 600; margin-top: 4px;">
+                                Erode, Tamil Nadu
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Sudhir V</h3>
+                <p>Aspiring Software Engineer | ML & Web Developer</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-socials">
+                <a href="https://github.com/sudhir01082007" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/sudhir0108" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:sudhirkvp2023@gmail.com" class="social-icon-btn" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sudhir V | Portfolio Website. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
